@@ -361,13 +361,41 @@ p, h1, h2, h3, figure { margin-top: 0; }
   background: #fff;
   transition: transform .5s cubic-bezier(.2,.7,.2,1);
 }
-.paper-figure a:hover img { transform: scale(1.018); }
+.paper-figure a:hover > img { transform: scale(1.018); }
 .paper-figure .paper-figure-panels {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   row-gap: .25rem;
   background: var(--white);
 }
 .paper-with-stacked-panels .paper-figure { max-width: 290px; }
+/* Viewport widths and offsets in source-image pixels. */
+.reputation-panels {
+  --source-width: 1280;
+  --panel-width: 570;
+  --panel-a-start: 77;
+  --panel-b-start: 643;
+}
+.demand-panels {
+  --source-width: 1868;
+  --panel-width: 918;
+  --panel-a-start: 0;
+  --panel-b-start: 950;
+}
+.paper-panel-crop {
+  --panel-start: var(--panel-a-start);
+  overflow: hidden;
+}
+.paper-panel-crop + .paper-panel-crop {
+  --panel-start: var(--panel-b-start);
+  margin-top: .65rem;
+}
+.paper-figure .paper-panel-crop img {
+  width: calc(100% * var(--source-width) / var(--panel-width));
+  max-width: none;
+  max-height: none;
+  margin-inline-start: calc(-100% * var(--panel-start) / var(--panel-width));
+}
 .paper-figure-panels span {
   color: var(--ink);
   font-family: var(--serif);

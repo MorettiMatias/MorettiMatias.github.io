@@ -18,7 +18,7 @@
   <title>Matias Moretti</title>
   <link rel="canonical" href="https://morettimatias.github.io/">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261201">
+  <link rel="stylesheet" href="styles.css?v=20261201-2">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -79,7 +79,7 @@
       <div class="paper-list">
         <h2 class="category-title" id="publications-title">Publications</h2>
 
-        <article class="paper paper-with-figure" id="reputation">
+        <article class="paper paper-with-figure paper-with-stacked-panels" id="reputation">
           <div class="paper-meta">
             <p class="paper-status">Journal of Political Economy</p>
             <h3><a href="https://www.journals.uchicago.edu/doi/epdf/10.1086/724855">Information Frictions, Reputation, and Sovereign Spreads</a></h3>
@@ -89,8 +89,13 @@
             </div>
           </div>
           <figure class="paper-figure">
-            <a href="https://www.journals.uchicago.edu/doi/epdf/10.1086/724855" aria-label="Open Information Frictions, Reputation, and Sovereign Spreads">
-              <img src="assets/figures/reputation-clean.webp" alt="Argentina's reported inflation and sovereign spreads diverging from regional measures" width="1280" height="517">
+            <a class="paper-figure-panels reputation-panels" href="https://www.journals.uchicago.edu/doi/epdf/10.1086/724855" aria-label="Open Information Frictions, Reputation, and Sovereign Spreads">
+              <div class="paper-panel-crop">
+                <img src="assets/figures/reputation-clean.webp" alt="Panel A: Argentina’s official and alternative inflation measures" width="1280" height="517" loading="lazy">
+              </div>
+              <div class="paper-panel-crop">
+                <img src="assets/figures/reputation-clean.webp" alt="Panel B: Sovereign bond spreads for Argentina and the Latin American average" width="1280" height="517" loading="lazy">
+              </div>
             </a>
             <figcaption>Argentina’s inflation misreport and the decoupling of sovereign spreads.</figcaption>
           </figure>
@@ -107,7 +112,7 @@
       <div class="paper-list">
         <h2 class="category-title" id="working-papers-title">Working papers</h2>
 
-        <article class="paper paper-with-figure" id="inelastic-demand">
+        <article class="paper paper-with-figure paper-with-stacked-panels" id="inelastic-demand">
           <div class="paper-meta">
             <p class="paper-status">Revise &amp; Resubmit · Econometrica</p>
             <h3><a href="files/Moretti_et_al_2026.pdf">Inelastic Demand Meets Optimal Supply of Risky Sovereign Bonds</a></h3>
@@ -115,8 +120,13 @@
             <div class="paper-links"><a href="files/Moretti_et_al_2026.pdf">PDF <span aria-hidden="true">↗</span></a></div>
           </div>
           <figure class="paper-figure">
-            <a href="files/Moretti_et_al_2026.pdf" aria-label="Open Inelastic Demand Meets Optimal Supply of Risky Sovereign Bonds">
-              <img src="assets/figures/demand-elasticity.png" alt="Reduced-form inverse demand elasticity and comparison with model-implied elasticity" width="1868" height="820" loading="lazy">
+            <a class="paper-figure-panels demand-panels" href="files/Moretti_et_al_2026.pdf" aria-label="Open Inelastic Demand Meets Optimal Supply of Risky Sovereign Bonds">
+              <div class="paper-panel-crop">
+                <img src="assets/figures/demand-elasticity.png" alt="Panel A: Reduced-form inverse demand elasticity across values of kappa" width="1868" height="820" loading="lazy">
+              </div>
+              <div class="paper-panel-crop">
+                <img src="assets/figures/demand-elasticity.png" alt="Panel B: Reduced-form and model-implied inverse demand elasticities across sovereign spreads" width="1868" height="820" loading="lazy">
+              </div>
             </a>
             <figcaption>Reduced-form inverse demand elasticity and its model-implied counterpart.</figcaption>
           </figure>
